@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "totorialmod",
+	"version": "${version}",
+	"name": "TotorialMod",
+	"description": "Totorial mod for me :3",
+	"authors": [
+		"m4c5"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/totorialmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.m4c5.tutorialmod.TotorialMod"
+		],
+		"fabric-datagen": [
+			"net.m4c5.tutorialmod.TotorialModDataGenerator"
+		],
+		"client": [
+			"net.m4c5.tutorialmod.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"totorialmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
